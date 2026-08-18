@@ -25,5 +25,5 @@ The entire infrastructure is containerized to guarantee cross-platform reproduci
 
 1. Clone the repository:
 ```bash
-git clone [https://github.com/YOUR_USERNAME/sensor-data-pipeline.git](https://github.com/YOUR_USERNAME/sensor-data-pipeline.git)
+git clone [https://github.com/tahjib07/sensor-data-pipeline.git](https://github.com/YOUR_USERNAME/sensor-data-pipeline.git)
 cd sensor-data-pipeline
